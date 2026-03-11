@@ -4,7 +4,7 @@ Une application Todo List simple déployée avec Docker Compose, utilisant Nginx
 
 Cette version utilise une base MySQL à créer manuellement pour plus de contrôle lors du développement et de la démonstration.
 
----
+
 
 ## Fonctionnalités
 
@@ -13,7 +13,7 @@ Cette version utilise une base MySQL à créer manuellement pour plus de contrô
 - Interface simple en PHP
 - Architecture conteneurisée avec Docker Compose
 
----
+
 
 ## Architecture du projet
 
@@ -35,7 +35,7 @@ docker_web_stack
 └── delete.php # Suppression de tâche
 
 
----
+
 
 ## Pré-requis
 
@@ -43,7 +43,7 @@ docker_web_stack
 - Docker Compose
 - Navigateur web (Chrome, Firefox…)
 
----
+
 
 ## Installation & Lancement
 
