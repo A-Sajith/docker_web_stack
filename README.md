@@ -52,19 +52,19 @@ docker_web_stack
 ```bash
 git clone https://github.com/A-Sajith/docker_web_stack.git
 cd docker_web_stack
-
+```
 Lancer Docker Compose :
-
+```bash
 docker compose up -d
-
+```
 Les services démarrent : Nginx, PHP et MySQL.
 
 Pour MySQL il faut crée la table tasks donc pour sa il faut faire :
-
+```bash
 docker exec -it docker_web_stack-mysql-1 mysql -u root -p
 
 Mot de passe : root
-
+```
 Puis dans MySQL :
 
 CREATE DATABASE todolist;
