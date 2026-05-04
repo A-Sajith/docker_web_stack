@@ -17,7 +17,7 @@ Cette version utilise une base MySQL à créer manuellement pour plus de contrô
 
 ## Architecture du projet
 
-
+```
 docker_web_stack
 │
 ├── docker-compose.yml # Définition des services Docker
@@ -34,7 +34,7 @@ docker_web_stack
 ├── add.php # Ajout de tâche
 └── delete.php # Suppression de tâche
 
-
+```
 
 
 ## Pré-requis
